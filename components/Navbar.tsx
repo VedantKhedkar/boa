@@ -70,10 +70,10 @@ export default function Navbar() {
   }, [isOpen]);
 
   const navLinks = [
-    { name: "Home", href: "#home", icon: FaHome },
-    { name: "Services", href: "#services", icon: FaHandshake },
-    { name: "Business", href: "#proposal", icon: FaBriefcase },
-    { name: "About Us", href: "#about", icon: FaInfoCircle },
+    { name: "Home", href: "/", icon: FaHome },
+    { name: "Services", href: "/about#services", icon: FaHandshake },
+    { name: "Business", href: "/about#proposal", icon: FaBriefcase },
+    { name: "About Us", href: "/about", icon: FaInfoCircle },
     { name: "Contact", href: "#footer", icon: FaEnvelope },
   ];
 
@@ -109,14 +109,14 @@ export default function Navbar() {
               
               <div className="flex items-center gap-2 lg:gap-3">
                 <Link
-                  href="#hiring"
+                  href="/about#hiring"
                   className="text-purple-600 border-2 border-purple-600 px-3 lg:px-5 py-1.5 rounded-full font-semibold hover:bg-purple-50 transition-all text-xs lg:text-sm whitespace-nowrap"
                 >
                   Join Us
                 </Link>
 
                 <Link
-                  href="#proposal"
+                  href="/about#proposal"
                   className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-4 lg:px-6 py-2 rounded-full font-semibold hover:shadow-lg hover:shadow-purple-200/50 hover:-translate-y-0.5 transition-all text-xs lg:text-sm whitespace-nowrap"
                 >
                   Get Started
@@ -174,7 +174,7 @@ export default function Navbar() {
 
         <div className="p-6 border-t border-purple-50 flex flex-col gap-3">
           <Link
-            href="#hiring"
+            href="/about#hiring"
             onClick={() => setIsOpen(false)}
             className="flex items-center justify-center w-full border-2 border-purple-600 text-purple-600 px-6 py-3.5 rounded-2xl font-bold active:scale-95 transition-all"
           >
@@ -183,7 +183,7 @@ export default function Navbar() {
           </Link>
 
           <Link
-            href="#proposal"
+            href="/about#proposal"
             onClick={() => setIsOpen(false)}
             className="flex items-center justify-center w-full bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-4 rounded-2xl font-bold shadow-lg shadow-purple-200/40 active:scale-95 transition-all"
           >
